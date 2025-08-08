@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAAMU Santé - Votre partenaire de confiance en Côte d'Ivoire</title>
+    <meta name="description" content="CAAMU Santé est le spécialiste de l'assistance médicale en Côte d'Ivoire, offrant une tranquillité d'esprit totale pour tous vos besoins de santé.">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Ajout de Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Assurez-vous que ces deux lignes sont dans votre <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+
+ <!-- EN-TÊTE PRINCIPAL -->
+ <header class="main-header">
+    <div class="container">
+        <!-- Logo à gauche -->
+        <a href="index.html" class="logo-container">
+            <img src="WhatsApp Image 2025-08-07 at 11.38.51.jpeg" alt="CAAMU SANTE Logo">
+            <span class="company-name">CAAMU SANTE</span>
+        </a>
+
+        <!-- Navigation et actions pour grand écran -->
+        <div class="desktop-nav">
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+22578717179" class="phone-number">
+                <span class="material-symbols-outlined">phone_enabled</span>
+                (+225) 78 71 71 79
+            </a>
+            <a href="rendez-vous.html" class="btn btn-cta">Rendez-vous</a>
+        </div>
+
+        <!-- Bouton pour le menu mobile -->
+        <button class="nav-toggler">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </div>
+ </header>
+
+ <!-- FENÊTRE DE NAVIGATION MOBILE (initialement cachée) -->
+ <div class="mobile-nav-overlay">
+    <button class="close-btn">
+        <span class="material-symbols-outlined">close</span>
+    </button>
+    <nav class="mobile-menu">
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="rendez-vous.html" class="btn-mobile-cta">Rendez-vous</a></li>
+        </ul>
+    </nav>
+ </div>
+
+    <main>
+        <section class="hero-section">
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="agents-de-sante-a-coup-moyen-a-l-hopital.jpg" style="width:100%">
+                    <div class="text-container">
+                        <h1>CAAMU Santé - Votre partenaire de confiance pour une santé complète et accessible en Côte d'Ivoire.</h1>
+                        <p class="slogan">Votre bien-être est notre priorité absolue. CAAMU Santé est le spécialiste de l'assistance médicale en Côte d'Ivoire, conçu pour vous offrir une tranquillité d'esprit totale face à tous vos besoins de santé, de l'urgence à la prévention. Grâce à notre expertise et notre réseau, nous vous garantissons un accompagnement fluide et rassurant, sans frontières.</p>
+                        <a href="services.html" class="btn btn-primary">Découvrez nos services dès maintenant.</a>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="infirmieres-a-coup-moyen-travaillant-ensemble (1).jpg" style="width:100%">
+                    <div class="text-container">
+                        <h1>CAAMU Santé - Votre partenaire de confiance pour une santé complète et accessible en Côte d'Ivoire.</h1>
+                        <p class="slogan">Votre bien-être est notre priorité absolue. CAAMU Santé est le spécialiste de l'assistance médicale en Côte d'Ivoire, conçu pour vous offrir une tranquillité d'esprit totale face à tous vos besoins de santé, de l'urgence à la prévention. Grâce à notre expertise et notre réseau, nous vous garantissons un accompagnement fluide et rassurant, sans frontières.</p>
+                        <a href="services.html" class="btn btn-primary">Découvrez nos services dès maintenant.</a>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="medecin-d-origine-africaine-aidant-un-patient-malade-a-la-clinique-de-l-hopital-medecin-utilisant-des-equipements-medicaux-et-des-technologies-pour-les-soins-et-le-traitement-des-jeunes-femmes-personne-noire-au-li.jpg" style="width:100%">
+                    <div class="text-container">
+                        <h1>CAAMU Santé - Votre partenaire de confiance pour une santé complète et accessible en Côte d'Ivoire.</h1>
+                        <p class="slogan">Votre bien-être est notre priorité absolue. CAAMU Santé est le spécialiste de l'assistance médicale en Côte d'Ivoire, conçu pour vous offrir une tranquillité d'esprit totale face à tous vos besoins de santé, de l'urgence à la prévention. Grâce à notre expertise et notre réseau, nous vous garantissons un accompagnement fluide et rassurant, sans frontières.</p>
+                        <a href="services.html" class="btn btn-primary">Découvrez nos services dès maintenant.</a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align:center">
+                <button class="dot" onclick="currentSlide(1)"></button>
+                <button class="dot" onclick="currentSlide(2)"></button>
+                <button class="dot" onclick="currentSlide(3)"></button>
+            </div>
+        </section>
+
+        <section class="container services-overview">
+
+            <h2 style="text-align: center; margin-bottom: 40px;">Un aperçu de nos services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-plane-departure"></i></div>
+                    <h3>Séjour médical</h3>
+                    <p>Organisation complète de votre séjour médical pour des soins de qualité.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-ambulance"></i></div>
+                    <h3>Évacuation sanitaire</h3>
+                    <p>Transport rapide et sécurisé par avion sanitaire en cas d'urgence.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-first-aid"></i></div>
+                    <h3>Prévention des maladies</h3>
+                    <p>Lutte contre les épidémies par la distribution de kits médicaux.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container about-us-section">
+             <div class="content-wrapper">
+                <div>
+                    <img src="personnel-medical-afro-americain-masculin-et-feminin-discutant-des-resultats-du-diagnostic.jpg" alt="Équipe médicale de CAAMU Santé">
+                </div>
+                <div>
+                    <h2>Qui sommes-nous ?</h2>
+                    <p>Forts d'une longue expérience dans l'assistance médicale et l'assurance santé, nous simplifions l'accès à des soins de haute qualité en Côte d'Ivoire et à l'international.</p>
+                    <a href="a-propos.html" class="btn btn-primary">En savoir plus sur nous</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CAAMU Santé. Tous droits réservés.</p>
+            <!-- Ajouter des liens vers les réseaux sociaux ici si nécessaire -->
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 700, // Animation duration
+        easing: 'ease-out-quart', // Animation easing
+        once: true, // Whether animation should happen only once
+        delay: 50,
+      });
+    </script>
+
+</body>
+</html>

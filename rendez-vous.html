@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prenez soin de vous en toute simplicité - CAAMU Santé</title>
+    <meta name="description" content="Planifiez votre consultation ou séjour médical avec CAAMU Santé. Remplissez notre formulaire pour prendre rendez-vous.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header-main">
+        <div class="header-top-bar">
+            Urgence médicale : (+225) 78 71 71 79 / email : caamusante@gmail.com
+        </div>
+        <div class="container">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="WhatsApp Image 2025-08-07 at 11.38.51.jpeg" alt="CAAMU SANTE Logo">
+                </a>
+                <span class="company-name">CAAMU SANTE</span>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="rendez-vous.html" class="btn btn-primary active">Rendez-vous</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggler">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 style="text-align: center;">Prenez soin de vous en toute simplicité.</h1>
+            <p style="text-align: center; max-width: 800px; margin: 20px auto 40px;">Planifiez votre prochaine consultation ou votre séjour médical en toute sérénité. Remplissez le formulaire ci-dessous et notre équipe vous recontactera rapidement pour confirmer votre rendez-vous et vous fournir toutes les informations nécessaires.</p>
+            
+            <form style="max-width: 700px; margin: 0 auto;">
+                <div class="form-group">
+                    <label for="nom">Nom <span class="required">*</span></label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="prenom">Prénom <span class="required">*</span></label>
+                    <input type="text" id="prenom" name="prenom" required>
+                </div>
+                <div class="form-group">
+                    <label for="telephone">Numéro de téléphone <span class="required">*</span></label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="motif">Motif du rendez-vous</label>
+                    <input type="text" id="motif" name="motif">
+                </div>
+                <div class="form-group">
+                    <label for="date">Date souhaitée</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Confirmer le rendez-vous</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CAAMU Santé. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
